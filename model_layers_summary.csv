@@ -1,0 +1,9 @@
+Layer,Parameters,Activation
+embedding_1,1918976,None
+bidirectional_2,98816,None
+dropout_3,0,None
+bidirectional_3,41216,None
+dropout_4,0,None
+dense_2,4160,relu
+dropout_5,0,None
+dense_3,195,softmax
